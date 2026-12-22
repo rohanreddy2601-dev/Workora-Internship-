@@ -1,6 +1,6 @@
 # Sampling and Uncertainty by Simulation
 
-Workora Data Science internship, Task 2.
+Workora Data Science internship, Task 1.
 
 This project uses Python simulations to show why sample means follow a bell curve, and uses the bootstrap to measure the uncertainty of an estimate. All data is made up and generated inside the notebook.
 
